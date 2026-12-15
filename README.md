@@ -79,13 +79,16 @@ I'm someone who enjoys exploring technology, understanding how things work, and 
 
 ---
 
+
 <!-- ═══════════════════ FEATURED PROJECTS ═══════════════════ -->
 
 <h2 align="center">🚀 Featured Projects</h2>
 
 <div align="center">
 
-A collection of things I've built, experimented with and learned from.
+A selection of projects showcasing my work, technical interests and hands-on learning.
+
+<br/>
 
 </div>
 
@@ -93,19 +96,26 @@ A collection of things I've built, experimented with and learned from.
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">📧 Email Spam Detection</h3>
+<h3 align="center">🛡️ AI-Driven Multi-Source Cyber Threat Detection</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://skillicons.dev/icons?i=python,tensorflow" />
 </p>
 
 <p align="center">
-An NLP-based project focused on identifying and classifying spam emails using machine learning and text processing.
+An AI-powered cybersecurity system designed to identify malicious files, suspicious URLs and potential network threats through intelligent analysis.
 </p>
 
+**Key Features**
+- Analyzes URLs, APKs, documents, images and ZIP files.
+- Uses CNN, LSTM and Autoencoder models for threat classification and anomaly detection.
+- Includes a network intrusion detection concept with real-time alerts.
+- Uses Generative AI to provide explainable threat insights and security recommendations.
+- Includes a research paper and deployed demo.
+
 <p align="center">
-<a href="YOUR_PROJECT_1_URL">
-<img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/tanusharma21/AI-Driven-Multi-Source-Cyber-Threat-Detection-System-for-Real-Time-Security-Analysis">
+<img src="https://img.shields.io/badge/Explore_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -113,19 +123,108 @@ An NLP-based project focused on identifying and classifying spam emails using ma
 
 <td width="50%" valign="top">
 
-<h3 align="center">📊 Projectopia</h3>
+<h3 align="center">📊 Startup Ecosystem & Funding Trends in India</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+<p align="center">
+A group capstone project focused on analyzing India's startup ecosystem and understanding funding patterns, investment trends and factors influencing startup growth.
+</p>
+
+**Key Features**
+- Data cleaning and preparation for startup funding analysis.
+- Exploration of funding trends across different sectors, locations and time periods.
+- Interactive data visualizations and dashboards.
+- Machine learning-based exploration of startup success and funding outcomes.
+
+<p align="center">
+<a href="https://github.com/tanusharma21/GROUP-02---Analyzing-Startup-Ecosystem-and-Funding-Trends-in-India">
+<img src="https://img.shields.io/badge/Explore_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📋 Projectopia</h3>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=javascript,nodejs,postgres" />
 </p>
 
 <p align="center">
-A multi-page project focused on project organization, task management and collaborative workflows.
+A full-stack project and task management platform designed to organize workflows, simplify collaboration and help teams manage their work efficiently.
+</p>
+
+**Key Features**
+- User authentication and role-based access.
+- Project creation and organization.
+- Task assignment and progress tracking.
+- Team collaboration and workflow management.
+
+<p align="center">
+<a href="https://github.com/tanusharma21/Projectopia">
+<img src="https://img.shields.io/badge/Explore_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">👥 Team Task Manager</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,javascript,nodejs,sqlite" />
 </p>
 
 <p align="center">
-<a href="YOUR_PROJECT_2_URL">
-<img src="https://img.shields.io/badge/View_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+A web-based team management application that brings users, teams, projects and tasks together through a centralized dashboard.
+</p>
+
+**Key Features**
+- User registration, login and role-based access.
+- Team, project and task management.
+- Dashboard for an organized overview of activities.
+- Responsive interface built with HTML, CSS and JavaScript.
+- Express backend with REST-style routes and SQL.js database.
+
+<p align="center">
+<a href="https://github.com/tanusharma21/Team-Task-Manager">
+<img src="https://img.shields.io/badge/Explore_Project-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+<h3 align="center">📧 Email Spam Detection Using NLP</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+<p align="center">
+A machine learning and Natural Language Processing project that classifies email messages as spam or legitimate by analyzing their textual content.
+</p>
+
+**Key Features**
+- Text preprocessing and cleaning.
+- Natural Language Processing for email analysis.
+- Machine learning-based spam classification.
+- Identification of spam and legitimate email messages.
+
+<p align="center">
+<a href="--">
+<img src="https://img.shields.io/badge/Repository_Not_Available-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -135,9 +234,12 @@ A multi-page project focused on project organization, task management and collab
 
 <div align="center">
 
+<br/>
+
 **More projects coming soon! ✨**
 
 </div>
+
 
 ---
 
