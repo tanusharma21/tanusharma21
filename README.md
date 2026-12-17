@@ -346,7 +346,7 @@ Interested in technology, exchanging ideas or collaborating on interesting proje
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,20,24&section=footer" width="100%"/>
 
-**Thanks for stopping by! 💗**
+**Thanks for stopping💗**
 
 <sub>Made with curiosity, creativity and lots of coffee ☕</sub>
 
