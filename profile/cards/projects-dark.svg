@@ -1,0 +1,731 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       width="900" height="525"
+       viewBox="0 0 900 525">
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Courier New', monospace;
+      }
+      .pixel {
+        animation: glow 3s ease-in-out infinite alternate;
+      }
+      .appear {
+        animation: appear 1s ease-out both;
+      }
+      @keyframes glow {
+        from { opacity: .65; }
+        to { opacity: 1; }
+      }
+      @keyframes appear {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+    <rect width="900" height="525" fill="#140A12"/>
+  
+    <rect x="18" y="14" width="864" height="497"
+      fill="#241321" stroke="#573047" stroke-width="2"/>
+  
+    
+    <text x="35" y="55" font-size="19"
+      fill="#FF69B4">■ PROJECTS  /  BUILD LOG</text>
+  
+    
+    <text x="35" y="73" font-size="11"
+      fill="#573047">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+  
+  
+      <rect x="38" y="80" width="824" height="68"
+        fill="#140A12" stroke="#573047" stroke-width="2"/>
+      <rect x="38" y="80" width="9" height="68"
+        fill="#EF93C4"/>
+    
+    <text x="62" y="107" font-size="16"
+      fill="#FF69B4">01  AI-Driven Cyber Threat Detection</text>
+  
+    <text x="62" y="129" font-size="12"
+      fill="#C49AAF">Multi-source threat detection using AI and machine learning.</text>
+  
+        <rect class="pixel"
+          x="804"
+          y="92"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="92"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="92"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="92"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="99"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="99"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="99"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="106"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="106"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="106"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="106"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="113"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="113"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="113"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="120"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="120"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="120"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="120"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="127"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="127"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="127"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+      <rect x="38" y="165" width="824" height="68"
+        fill="#140A12" stroke="#573047" stroke-width="2"/>
+      <rect x="38" y="165" width="9" height="68"
+        fill="#EF93C4"/>
+    
+    <text x="62" y="192" font-size="16"
+      fill="#FF69B4">02  Startup Ecosystem Analysis</text>
+  
+    <text x="62" y="214" font-size="12"
+      fill="#C49AAF">Exploring startup funding trends and India&apos;s startup ecosystem.</text>
+  
+        <rect class="pixel"
+          x="811"
+          y="177"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="177"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="177"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="184"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="184"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="184"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="184"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="191"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="191"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="191"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="198"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="198"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="198"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="198"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="205"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="205"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="205"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="205"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="212"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="212"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="212"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="38" y="250" width="824" height="68"
+        fill="#140A12" stroke="#573047" stroke-width="2"/>
+      <rect x="38" y="250" width="9" height="68"
+        fill="#EF93C4"/>
+    
+    <text x="62" y="277" font-size="16"
+      fill="#FF69B4">03  Projectopia</text>
+  
+    <text x="62" y="299" font-size="12"
+      fill="#C49AAF">A full-stack project and task management application.</text>
+  
+        <rect class="pixel"
+          x="790"
+          y="262"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="262"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="262"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="269"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="269"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="269"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="269"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="276"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="276"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="276"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="283"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="283"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="283"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="283"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="290"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="290"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="290"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="297"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="297"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="297"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="297"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="38" y="335" width="824" height="68"
+        fill="#140A12" stroke="#573047" stroke-width="2"/>
+      <rect x="38" y="335" width="9" height="68"
+        fill="#EF93C4"/>
+    
+    <text x="62" y="362" font-size="16"
+      fill="#FF69B4">04  Team Task Manager</text>
+  
+    <text x="62" y="384" font-size="12"
+      fill="#C49AAF">A web application for managing teams, projects and tasks.</text>
+  
+        <rect class="pixel"
+          x="790"
+          y="347"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="347"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="347"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="347"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="354"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="354"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="354"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="361"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="361"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="361"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="361"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="368"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="368"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="368"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="368"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="375"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="375"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="375"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="382"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="382"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="382"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="382"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="38" y="420" width="824" height="68"
+        fill="#140A12" stroke="#573047" stroke-width="2"/>
+      <rect x="38" y="420" width="9" height="68"
+        fill="#EF93C4"/>
+    
+    <text x="62" y="447" font-size="16"
+      fill="#FF69B4">05  Email Spam Detection</text>
+  
+    <text x="62" y="469" font-size="12"
+      fill="#C49AAF">An NLP-based email spam classification project.</text>
+  
+        <rect class="pixel"
+          x="797"
+          y="432"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="432"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="432"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="432"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="439"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="439"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="439"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="446"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="446"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="446"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="446"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="453"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="818"
+          y="453"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="453"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="790"
+          y="460"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="797"
+          y="460"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="825"
+          y="460"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="832"
+          y="460"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="804"
+          y="467"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="811"
+          y="467"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="839"
+          y="467"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      </svg>

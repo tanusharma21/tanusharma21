@@ -1,0 +1,52 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       width="900" height="150"
+       viewBox="0 0 900 150">
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Courier New', monospace;
+      }
+      .pixel {
+        animation: glow 3s ease-in-out infinite alternate;
+      }
+      .appear {
+        animation: appear 1s ease-out both;
+      }
+      @keyframes glow {
+        from { opacity: .65; }
+        to { opacity: 1; }
+      }
+      @keyframes appear {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+    <rect width="900" height="150" fill="#FFF5F9"/>
+  
+    <rect x="18" y="14" width="864" height="122"
+      fill="#FFFFFF" stroke="#EBC5D9" stroke-width="2"/>
+  
+    
+    <text x="35" y="55" font-size="19"
+      fill="#FF69B4">■ CONNECT  /  SOCIAL_LINKS</text>
+  
+    
+    <text x="35" y="73" font-size="11"
+      fill="#EBC5D9">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+  
+  
+      <rect x="42" y="85" width="240" height="42"
+        fill="#FFF5F9" stroke="#EBC5D9" stroke-width="2"/>
+    
+    <text x="56" y="112" font-size="15"
+      fill="#FF69B4">&gt; GitHub</text>
+  
+      <rect x="322" y="85" width="240" height="42"
+        fill="#FFF5F9" stroke="#EBC5D9" stroke-width="2"/>
+    
+    <text x="336" y="112" font-size="15"
+      fill="#FF69B4">&gt; LinkedIn</text>
+  </svg>

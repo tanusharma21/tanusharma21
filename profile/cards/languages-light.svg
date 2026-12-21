@@ -1,0 +1,307 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       width="900" height="260"
+       viewBox="0 0 900 260">
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Courier New', monospace;
+      }
+      .pixel {
+        animation: glow 3s ease-in-out infinite alternate;
+      }
+      .appear {
+        animation: appear 1s ease-out both;
+      }
+      @keyframes glow {
+        from { opacity: .65; }
+        to { opacity: 1; }
+      }
+      @keyframes appear {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+    <rect width="900" height="260" fill="#FFF5F9"/>
+  
+    <rect x="18" y="14" width="864" height="232"
+      fill="#FFFFFF" stroke="#EBC5D9" stroke-width="2"/>
+  
+    
+    <text x="35" y="55" font-size="19"
+      fill="#FF69B4">■ LANGUAGES  /  PIXEL GRID</text>
+  
+    
+    <text x="35" y="73" font-size="11"
+      fill="#EBC5D9">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+  
+  
+    <text x="42" y="115" font-size="14"
+      fill="#936B82">Connect GitHub data to display your languages.</text>
+  
+        <rect class="pixel"
+          x="55"
+          y="145"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="68"
+          y="145"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="120"
+          y="145"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="133"
+          y="145"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="42"
+          y="158"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="81"
+          y="158"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="94"
+          y="158"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="146"
+          y="158"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="159"
+          y="158"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="55"
+          y="171"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="68"
+          y="171"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="107"
+          y="171"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="120"
+          y="171"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="81"
+          y="184"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="94"
+          y="184"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="133"
+          y="184"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="146"
+          y="184"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="42"
+          y="197"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="55"
+          y="197"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="107"
+          y="197"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="120"
+          y="197"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="159"
+          y="197"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="68"
+          y="210"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="81"
+          y="210"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="133"
+          y="210"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="146"
+          y="210"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="42"
+          y="223"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="55"
+          y="223"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="94"
+          y="223"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="107"
+          y="223"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="159"
+          y="223"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="68"
+          y="236"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="81"
+          y="236"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="120"
+          y="236"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="133"
+          y="236"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="42"
+          y="249"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="94"
+          y="249"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="107"
+          y="249"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="146"
+          y="249"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="159"
+          y="249"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="55"
+          y="262"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="68"
+          y="262"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="120"
+          y="262"
+          width="10" height="10"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="133"
+          y="262"
+          width="10" height="10"
+          fill="#EF93C4"/>
+      </svg>

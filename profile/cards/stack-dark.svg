@@ -1,0 +1,706 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       width="900" height="433"
+       viewBox="0 0 900 433">
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Courier New', monospace;
+      }
+      .pixel {
+        animation: glow 3s ease-in-out infinite alternate;
+      }
+      .appear {
+        animation: appear 1s ease-out both;
+      }
+      @keyframes glow {
+        from { opacity: .65; }
+        to { opacity: 1; }
+      }
+      @keyframes appear {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+    <rect width="900" height="433" fill="#140A12"/>
+  
+    <rect x="18" y="14" width="864" height="405"
+      fill="#241321" stroke="#573047" stroke-width="2"/>
+  
+    
+    <text x="35" y="55" font-size="19"
+      fill="#FF69B4">■ TECH_STACK  /  INSTALLED</text>
+  
+    
+    <text x="35" y="73" font-size="11"
+      fill="#573047">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+  
+  
+      <rect x="35" y="85" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="44" y="95" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="54" y="95" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="44" y="105" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="73" y="124" font-size="14"
+      fill="#FFEAF5">Python</text>
+  
+        <rect class="pixel"
+          x="206"
+          y="97"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="213"
+          y="97"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="192"
+          y="104"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="199"
+          y="111"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="206"
+          y="111"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="192"
+          y="118"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="213"
+          y="118"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+      <rect x="243" y="85" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="252" y="95" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="262" y="95" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="252" y="105" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="281" y="124" font-size="14"
+      fill="#FFEAF5">JavaScript</text>
+  
+        <rect class="pixel"
+          x="421"
+          y="97"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="400"
+          y="104"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="407"
+          y="104"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="414"
+          y="111"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="421"
+          y="111"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="400"
+          y="118"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="407"
+          y="118"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="451" y="85" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="460" y="95" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="470" y="95" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="460" y="105" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="489" y="124" font-size="14"
+      fill="#FFEAF5">HTML</text>
+  
+        <rect class="pixel"
+          x="608"
+          y="97"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="615"
+          y="104"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="622"
+          y="104"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="608"
+          y="111"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="629"
+          y="111"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="615"
+          y="118"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="622"
+          y="118"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="35" y="167" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="44" y="177" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="54" y="177" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="44" y="187" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="73" y="206" font-size="14"
+      fill="#FFEAF5">CSS</text>
+  
+        <rect class="pixel"
+          x="192"
+          y="179"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="199"
+          y="179"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="206"
+          y="186"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="213"
+          y="186"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="192"
+          y="193"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="199"
+          y="193"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="206"
+          y="200"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="213"
+          y="200"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="243" y="167" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="252" y="177" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="262" y="177" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="252" y="187" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="281" y="206" font-size="14"
+      fill="#FFEAF5">Git</text>
+  
+        <rect class="pixel"
+          x="407"
+          y="179"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="414"
+          y="179"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="400"
+          y="186"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="421"
+          y="186"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="407"
+          y="193"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="414"
+          y="193"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="421"
+          y="200"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+      <rect x="451" y="167" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="460" y="177" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="470" y="177" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="460" y="187" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="489" y="206" font-size="14"
+      fill="#FFEAF5">GitHub</text>
+  
+        <rect class="pixel"
+          x="622"
+          y="179"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="629"
+          y="179"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="608"
+          y="186"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="615"
+          y="186"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="622"
+          y="193"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="629"
+          y="193"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="608"
+          y="200"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="35" y="249" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="44" y="259" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="54" y="259" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="44" y="269" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="73" y="288" font-size="14"
+      fill="#FFEAF5">VS Code</text>
+  
+        <rect class="pixel"
+          x="192"
+          y="261"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="213"
+          y="261"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="199"
+          y="268"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="206"
+          y="268"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="213"
+          y="275"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="192"
+          y="282"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="199"
+          y="282"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="243" y="249" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="252" y="259" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="262" y="259" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="252" y="269" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="281" y="288" font-size="14"
+      fill="#FFEAF5">Jupyter</text>
+  
+        <rect class="pixel"
+          x="400"
+          y="261"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="407"
+          y="261"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="414"
+          y="268"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="421"
+          y="268"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="400"
+          y="275"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="407"
+          y="282"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="414"
+          y="282"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="451" y="249" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="460" y="259" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="470" y="259" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="460" y="269" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="489" y="288" font-size="14"
+      fill="#FFEAF5">Postman</text>
+  
+        <rect class="pixel"
+          x="615"
+          y="261"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="622"
+          y="261"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="629"
+          y="268"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="608"
+          y="275"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="615"
+          y="275"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="622"
+          y="282"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="629"
+          y="282"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="35" y="331" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="44" y="341" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="54" y="341" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="44" y="351" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="73" y="370" font-size="14"
+      fill="#FFEAF5">Linux</text>
+  
+        <rect class="pixel"
+          x="206"
+          y="343"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="213"
+          y="343"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="192"
+          y="350"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="199"
+          y="357"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="206"
+          y="357"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="192"
+          y="364"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="213"
+          y="364"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+      <rect x="243" y="331" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="252" y="341" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="262" y="341" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="252" y="351" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="281" y="370" font-size="14"
+      fill="#FFEAF5">Bash</text>
+  
+        <rect class="pixel"
+          x="421"
+          y="343"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="400"
+          y="350"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="407"
+          y="350"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="414"
+          y="357"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="421"
+          y="357"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="400"
+          y="364"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="407"
+          y="364"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+      <rect x="451" y="331" width="190" height="66"
+        rx="5" fill="#140A12" stroke="#573047" stroke-width="1.5"/>
+
+      <rect x="460" y="341" width="8" height="8"
+        fill="#FF69B4"/>
+      <rect x="470" y="341" width="8" height="8"
+        fill="#F8BBD0"/>
+      <rect x="460" y="351" width="8" height="8"
+        fill="#F8BBD0"/>
+    
+    <text x="489" y="370" font-size="14"
+      fill="#FFEAF5">Docker</text>
+  
+        <rect class="pixel"
+          x="608"
+          y="343"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="615"
+          y="350"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="622"
+          y="350"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="608"
+          y="357"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="629"
+          y="357"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="615"
+          y="364"
+          width="5" height="5"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="622"
+          y="364"
+          width="5" height="5"
+          fill="#EF93C4"/>
+      </svg>

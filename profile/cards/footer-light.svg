@@ -1,0 +1,522 @@
+
+  <svg xmlns="http://www.w3.org/2000/svg"
+       width="900" height="125"
+       viewBox="0 0 900 125">
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Courier New', monospace;
+      }
+      .pixel {
+        animation: glow 3s ease-in-out infinite alternate;
+      }
+      .appear {
+        animation: appear 1s ease-out both;
+      }
+      @keyframes glow {
+        from { opacity: .65; }
+        to { opacity: 1; }
+      }
+      @keyframes appear {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+    <rect width="900" height="125" fill="#FFF5F9"/>
+  
+    
+    <rect x="18" y="14" width="864" height="97"
+      fill="#FFFFFF" stroke="#EBC5D9" stroke-width="2"/>
+  
+    
+    <text x="38" y="55" font-size="17"
+      fill="#FF69B4">TANU@GITHUB:~$ keep_learning</text>
+  
+    
+    <text x="38" y="88" font-size="14"
+      fill="#512D43">[████████████████░░░░]  BUILDING EVERY DAY</text>
+  
+    
+        <rect class="pixel"
+          x="757"
+          y="37"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="764"
+          y="37"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="785"
+          y="37"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="792"
+          y="37"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="820"
+          y="37"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="827"
+          y="37"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="848"
+          y="37"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="855"
+          y="37"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="883"
+          y="37"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="771"
+          y="44"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="778"
+          y="44"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="799"
+          y="44"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="806"
+          y="44"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="834"
+          y="44"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="841"
+          y="44"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="862"
+          y="44"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="869"
+          y="44"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="750"
+          y="51"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="757"
+          y="51"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="785"
+          y="51"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="792"
+          y="51"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="813"
+          y="51"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="820"
+          y="51"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="848"
+          y="51"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="855"
+          y="51"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="876"
+          y="51"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="883"
+          y="51"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="764"
+          y="58"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="771"
+          y="58"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="799"
+          y="58"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="806"
+          y="58"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="827"
+          y="58"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="834"
+          y="58"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="862"
+          y="58"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="869"
+          y="58"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="750"
+          y="65"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="757"
+          y="65"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="778"
+          y="65"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="785"
+          y="65"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="813"
+          y="65"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="820"
+          y="65"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="841"
+          y="65"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="848"
+          y="65"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="876"
+          y="65"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="883"
+          y="65"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="764"
+          y="72"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="771"
+          y="72"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="792"
+          y="72"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="799"
+          y="72"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="827"
+          y="72"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="834"
+          y="72"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="855"
+          y="72"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="862"
+          y="72"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="750"
+          y="79"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="778"
+          y="79"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="785"
+          y="79"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="806"
+          y="79"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="813"
+          y="79"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="841"
+          y="79"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="848"
+          y="79"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="869"
+          y="79"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="876"
+          y="79"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="757"
+          y="86"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="764"
+          y="86"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="792"
+          y="86"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="799"
+          y="86"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="820"
+          y="86"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="827"
+          y="86"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="855"
+          y="86"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="862"
+          y="86"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="883"
+          y="86"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="750"
+          y="93"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="771"
+          y="93"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="778"
+          y="93"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="806"
+          y="93"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="813"
+          y="93"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="834"
+          y="93"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="841"
+          y="93"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+        <rect class="pixel"
+          x="869"
+          y="93"
+          width="4" height="4"
+          fill="#FF69B4"/>
+      
+        <rect class="pixel"
+          x="876"
+          y="93"
+          width="4" height="4"
+          fill="#EF93C4"/>
+      
+  </svg>

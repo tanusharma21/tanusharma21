@@ -1,0 +1,71 @@
+
+{
+  "username": "tanusharma21",
+  "name": "Tanu",
+  "avatar": "profile/avatar.webp",
+  "tagline": "Curious Mind, Tech Enthusiast",
+  "location": "India",
+  "theme": {
+    "light": "#FFF5F9",
+    "dark": "#140A12",
+    "accent": "#EF93C4",
+    "secondary": "#F8BBD0",
+    "bright": "#FF69B4"
+  },
+  "about": [
+    "MCA student exploring software development and emerging technologies.",
+    "Interested in Artificial Intelligence, LLMs, prompt engineering and cybersecurity.",
+    "Building projects, learning new tools and improving every day."
+  ],
+  "stack": [
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Jupyter",
+    "Postman",
+    "Linux",
+    "Bash",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "name": "AI-Driven Cyber Threat Detection",
+      "description": "Multi-source threat detection using AI and machine learning.",
+      "url": "https://github.com/tanusharma21/AI-Driven-Multi-Source-Cyber-Threat-Detection-System-for-Real-Time-Security-Analysis"
+    },
+    {
+      "name": "Startup Ecosystem Analysis",
+      "description": "Exploring startup funding trends and India's startup ecosystem.",
+      "url": "https://github.com/tanusharma21/GROUP-02---Analyzing-Startup-Ecosystem-and-Funding-Trends-in-India"
+    },
+    {
+      "name": "Projectopia",
+      "description": "A full-stack project and task management application.",
+      "url": "https://github.com/tanusharma21/Projectopia"
+    },
+    {
+      "name": "Team Task Manager",
+      "description": "A web application for managing teams, projects and tasks.",
+      "url": "https://github.com/tanusharma21/Team-Task-Manager"
+    },
+    {
+      "name": "Email Spam Detection",
+      "description": "An NLP-based email spam classification project.",
+      "url": "--"
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/tanusharma21"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/tannu-sharma-3339b122b/"
+    }
+  ]
+}
